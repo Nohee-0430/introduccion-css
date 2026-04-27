@@ -1,0 +1,398 @@
+body {
+    background-color: #fcf6a5;
+    margin: 0%;
+}
+
+.footer-carnetynombre {
+    background-color: #C2DC80;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    margin-left: 0%;
+    margin-right: 0%;
+    margin-bottom: 0%;
+}
+
+.titulo-h1 {
+    text-align: center;
+    background-color: #C2DC80;
+    padding: 15px;
+    width: 100%;
+}
+
+.ul-nav {
+    list-style-type: none;
+    margin: 0%;
+    padding: 10px;
+    overflow: hidden;
+    background-color: #D56989;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.li-nav {
+    flex: 1;
+}
+
+.li-nav a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 10px;
+    text-decoration: none;
+}
+
+.li-nav a:hover {
+    background-color: #EA9CAF;
+}
+
+
+/*Página 1 - Estructura de CSS*/
+.main-pagina1 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.contenedor-secciones {
+    /*Div*/
+    display: flex;
+    flex-direction: column;
+    flex: 3;
+    gap: 20px;
+}
+
+.section-pagina1 {
+    background-color: #B4D998;
+    flex: 3;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.aside-pagina1 {
+    flex: 1;
+    background-color: #a2d9da;
+    padding: 20px;
+    min-width: 250px;
+    border-radius: 8px;
+}
+
+.titulo-h2 {
+    padding: 5px;
+    color: #CE0362;
+    text-decoration: underline;
+}
+
+.subtitulo-h3 {
+    color: #FE1662;
+    line-height: 0.5px;
+}
+
+.subtitulo-h4 {
+    color: #670F3C;
+    text-decoration: underline;
+    line-height: 0.5px;
+}
+
+article {
+    text-align: justify;
+    font-size: large;
+}
+
+.label-cssexterno {
+    color: blueviolet;
+}
+
+.li-type {
+    font-size: large;
+    color: #CE0362
+}
+
+/*Página 2 - Estructura de CSS*/
+.main-pagina2 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.section-pagina2 {
+    background-color: #B4D998;
+    padding: 10px;
+    border-radius: 8px;
+    flex: 1;
+    min-width: 280px;
+}
+
+.aside-pagina2 {
+    flex: 1;
+    background-color: #a2d9da;
+    padding: 20px;
+    min-width: 250px;
+    border-radius: 8px;
+}
+
+.contenedor-derecha {
+    /*Div*/
+    display: flex;
+    flex-direction: column;
+    flex: 3;
+    gap: 20px;
+    min-width: 300px;
+}
+
+/*Página 3 - Colores*/
+.main-pagina3 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.section-pagina3 {
+    background: #B4D998;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1;
+    min-width: 250px;
+}
+
+.aside-pagina3 {
+    background: #a2d9da;
+    padding: 20px;
+    border-radius: 8px;
+    flex-basis: 100%;
+}
+
+.li-namechartreuse {
+    background-color: chartreuse;
+    color: black;
+}
+
+.li-namedarkmagenta {
+    background-color: darkmagenta;
+    color: white;
+}
+
+.li-nameaquamarine {
+    background-color: aquamarine;
+    color: black;
+}
+
+.li-hexED6EA5 {
+    background-color: #ED6EA5;
+    color: black;
+}
+
+.li-hexFE0140 {
+    background-color: #FE0140;
+    color: white;
+}
+
+.li-hexAD3B25 {
+    background-color: #AD3B25;
+    color: white;
+}
+
+.li-rgb25019125 {
+    background-color: rgb(250, 19, 125);
+    color: white;
+}
+
+.li-rgb20214649 {
+    background-color: rgb(202, 146, 49);
+    color: white;
+}
+
+.li-rgb9313478 {
+    background-color: rgb(93, 134, 78);
+    color: white;
+}
+
+.li-hsl108466 {
+    background-color: hsl(10, 84%, 66%);
+    color: black;
+}
+
+.li-hsl625347 {
+    background-color: hsl(62, 53%, 47%);
+    color: black;
+}
+
+.li-hsl3323919 {
+    background-color: hsl(332, 38%, 19%);
+    color: white;
+}
+
+/*Página 4 - Bordes*/
+.main-pagina4 {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 20px;
+    align-items: stretch;
+}
+
+.secciones-vertic {
+    display: flex;
+}
+
+.section-pagina4 {
+    background-color: #B4D998;
+    flex: 2;
+    min-width: 250px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.aside-pagina4 {
+    display: block;
+    flex-direction: row;
+    background-color: #a2d9da;
+    padding: 20px;
+    border-radius: 8px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.borde1 {
+    border-style: solid;
+}
+
+.borde2 {
+    border-style: dashed;
+}
+
+.borde3 {
+    border-style: dotted;
+}
+
+.borde4 {
+    border-style: double;
+}
+
+.color1 {
+    border: solid 3px;
+    border-color: red;
+}
+
+.color2 {
+    border: solid 3px;
+    border-color: blue;
+}
+
+.color3 {
+    border: solid 3px;
+    border-color: green;
+}
+
+.redondeado1 {
+    border: solid 3px black;
+    border-radius: 10px;
+}
+
+.redondeado2 {
+    border: solid 3px black;
+    border-radius: 30px;
+}
+
+/*Página 5 - Sombreado*/
+.main-pagina5 {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.columna-izquierda {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 20px;
+}
+
+.section-pagina5 {
+    background: #B4D998;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.aside-pagina5 {
+    background: #a2d9da;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.section-derecha {
+    background: #B4D998;
+    flex: 1;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.sombra1 {
+    text-shadow: 2px 2px 5px gray;
+}
+
+.sombra2 {
+    text-shadow: 3px 3px 6px black;
+}
+
+.caja1 {
+    width: 200px;
+    padding: 20px;
+    margin: 10px;
+    background: white;
+    box-shadow: 5px 5px 10px gray;
+}
+
+.caja2 {
+    width: 200px;
+    padding: 20px;
+    margin: 10px;
+    background: white;
+    box-shadow: 8px 8px 15px black;
+}
+
+/*Página 6 - Fondos y Opacidad*/
+.main-pagina6 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.section-pagina6 {
+    background: #B4D998;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.aside-pagina6 {
+    background: #a2d9da;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.fondo1 {
+    background-color: lightblue;
+    padding: 20px;
+    margin: 10px;
+}
+
+.fondo2 {
+    background-color: lightgreen;
+    padding: 20px;
+    margin: 10px;
+}
+
+.imagenFondo {
+    background-image: url("https://i.pinimg.com/736x/0e/75/7b/0e757b7115a99b77f316a9dd51d6df13.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: black;
+    padding: 40px;
+    margin: 10px;
+}
